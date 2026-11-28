@@ -1,81 +1,69 @@
 
-<!-- ═══════════════════════════════════════════════════════ -->
-<!--          VAISHNAVI SONAWANE | NEON NEXUS               -->
-<!-- ═══════════════════════════════════════════════════════ -->
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:030712,35:071B3A,70:075985,100:00BFFF&height=250&section=header&text=VAISHNAVI%20SONAWANE&fontSize=43&fontColor=E0F7FF&fontAlignY=38&desc=ENGINEERING%20IDEAS%20INTO%20REALITY&descSize=14&descColor=67E8F9&descAlignY=58&animation=fadeIn" alt="Neon Nexus banner"/>
+<img width="100%" src="./assets/neon-banner.png" alt="Vaishnavi Sonawane - Neon Nexus"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=COMPUTER+SCIENCE+%26+TECHNOLOGY+STUDENT;SOFTWARE+DEVELOPMENT+ENTHUSIAST;EXPLORING+AI%2FML+%26+BLOCKCHAIN;LEARN.+BUILD.+INNOVATE.+REPEAT." alt="Developer introduction"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=17&duration=2500&pause=800&color=38BDF8&center=true&vCenter=true&width=650&lines=COMPUTER+SCIENCE+%26+TECHNOLOGY;SOFTWARE+DEVELOPMENT+ENTHUSIAST;EXPLORING+AI%2FML+%26+BLOCKCHAIN;LEARN.+BUILD.+INNOVATE.+GROW." alt="Typing animation"/>
 
 <br/><br/>
 
-<a href="https://github.com/vaishu-112004">
-<img src="https://img.shields.io/badge/GITHUB-030712?style=for-the-badge&logo=github&logoColor=38BDF8"/>
-</a>
-<a href="https://www.linkedin.com/in/vaishnavi-sonawane-96b633328/">
-<img src="https://img.shields.io/badge/LINKEDIN-030712?style=for-the-badge&logo=linkedin&logoColor=38BDF8"/>
-</a>
-<img src="https://komarev.com/ghpvc/?username=vaishu-112004&style=for-the-badge&color=0369A1&label=PROFILE+VIEWS"/>
+<a href="https://github.com/vaishu-112004"><img src="https://img.shields.io/badge/GITHUB-EXPLORE-030712?style=for-the-badge&logo=github&logoColor=38BDF8"/></a>
+<a href="https://www.linkedin.com/in/vaishnavi-sonawane-96b633328/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-030712?style=for-the-badge&logo=linkedin&logoColor=38BDF8"/></a>
 
 <br/><br/>
 
-<sub>◈ SOFTWARE DEVELOPMENT &nbsp; ◈ ARTIFICIAL INTELLIGENCE &nbsp; ◈ BLOCKCHAIN</sub>
+`◈ SOFTWARE DEVELOPMENT` &nbsp; `◈ AI / ML` &nbsp; `◈ BLOCKCHAIN`
 
 </div>
 
 ---
 
-## `01 // THE DEVELOPER`
+## ◈ 01 — ABOUT ME
 
 <table>
 <tr>
-<td width="60%" valign="top">
+<td width="62%" valign="top">
 
 ### Hello, World! I'm Vaishnavi.
 
-I am a Computer Science & Technology student passionate about turning ideas into practical technology solutions.
+I'm a Computer Science & Technology student interested in building practical software solutions.
 
-My interests include software development, AI/ML, blockchain technology and problem-solving.
+I enjoy exploring programming, software development, artificial intelligence, machine learning and blockchain technologies.
 
-I enjoy exploring new technologies, developing hands-on projects and continuously improving my programming fundamentals.
+My goal is to strengthen my technical foundations, build meaningful projects and grow as a software developer.
 
-**My development philosophy:**
-
-> Don't just learn technology. Understand it, build with it, and make it useful.
+**My approach:** Learn deeply. Build practically. Improve continuously.
 
 </td>
-<td width="40%" valign="top">
+<td width="38%" valign="top">
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/IDENTITY-DEV--001-0EA5E9?style=for-the-badge&labelColor=030712"/>
+<img src="https://img.shields.io/badge/PROFILE-DEV--001-0284C7?style=for-the-badge&labelColor=030712"/>
 
 <br/><br/>
 
-**PROFILE DATA**
+**LOCATION**
 
-`NAME`  
-Vaishnavi Sonawane
-
-`DOMAIN`  
-Computer Science
-
-`LOCATION`  
 India
 
-`CURRENT MODE`  
+**EDUCATION**
+
+Computer Science & Technology
+
+**INTERESTS**
+
+Software Development
+
+AI / ML
+
+Blockchain
+
+**STATUS**
+
 Learning & Building
-
-`INTERESTS`  
-Software | AI/ML | Blockchain
-
-<br/>
-
-<img src="https://img.shields.io/badge/STATUS-ACTIVELY_LEARNING-0891B2?style=flat-square"/>
 
 </div>
 </td>
@@ -84,7 +72,7 @@ Software | AI/ML | Blockchain
 
 ---
 
-## `02 // TECHNOLOGY UNIVERSE`
+## ◈ 02 — TECHNOLOGY MATRIX
 
 <div align="center">
 
@@ -92,7 +80,7 @@ Software | AI/ML | Blockchain
 
 <img src="https://skillicons.dev/icons?i=java,python,js,html,css&theme=dark" alt="Programming languages"/>
 
-### DATABASES & DEVELOPMENT TOOLS
+### DATABASES & TOOLS
 
 <img src="https://skillicons.dev/icons?i=mysql,postgres,git,github,vscode&theme=dark" alt="Databases and tools"/>
 
@@ -102,23 +90,17 @@ Software | AI/ML | Blockchain
 
 </div>
 
-**Current learning focus**
+**Currently strengthening**
 
-- Java programming and OOP fundamentals
-- Python programming and practical development
+- Java, OOP and programming fundamentals
+- Python and practical development
 - Data Structures and Algorithms
-- AI/ML concepts and applications
-- Blockchain and smart contract development
+- AI/ML concepts
+- Blockchain and smart contracts
 
 ---
 
-## `03 // PROJECTS I HAVE BUILT`
-
-<div align="center">
-
-*Ideas transformed into hands-on development projects.*
-
-</div>
+## ◈ 03 — FEATURED PROJECTS
 
 <table>
 <tr>
@@ -126,34 +108,32 @@ Software | AI/ML | Blockchain
 
 ### ◈ MediChain
 
-<img src="https://img.shields.io/badge/DOMAIN-BLOCKCHAIN-0EA5E9?style=flat-square"/>
+<img src="https://img.shields.io/badge/BLOCKCHAIN-0EA5E9?style=flat-square"/>
 
-**Pharmaceutical Drug Supply-Chain Traceability & Anti-Counterfeit System**
+**Pharmaceutical Supply-Chain Traceability & Anti-Counterfeit System**
 
 - QR-based medicine verification
 - Blockchain batch tracking
-- Supply-chain role management
+- Multi-role supply-chain workflow
 - Smart contract integration
 
-`React` `Flask` `Solidity`  
-`PostgreSQL` `Hardhat`
+`React` `Flask` `Solidity` `PostgreSQL` `Hardhat`
 
 </td>
 <td width="50%" valign="top">
 
 ### ◈ CreditShield
 
-<img src="https://img.shields.io/badge/DOMAIN-AI%20%2F%20ML-06B6D4?style=flat-square"/>
+<img src="https://img.shields.io/badge/AI%20%2F%20ML-06B6D4?style=flat-square"/>
 
 **AI-Powered Loan Origination & Risk Assessment**
 
 - Machine learning risk prediction
 - Financial behaviour analysis
 - Loan application workflow
-- XGBoost model integration
+- XGBoost integration
 
-`Python` `XGBoost` `Flutter`  
-`AI/ML`
+`Python` `XGBoost` `Flutter`
 
 </td>
 </tr>
@@ -162,33 +142,32 @@ Software | AI/ML | Blockchain
 
 ### ◈ Vaidya Aushadhi Setu
 
-<img src="https://img.shields.io/badge/DOMAIN-HEALTHTECH-0EA5E9?style=flat-square"/>
+<img src="https://img.shields.io/badge/HEALTHTECH-0EA5E9?style=flat-square"/>
 
-**Blockchain-Based Prescription Verification System**
+**Blockchain-Based Prescription Verification**
 
 - Digital prescription verification
 - QR-based prescription access
 - Doctor, patient and pharmacist roles
 - IPFS integration
 
-`Python` `Flask` `Solidity`  
-`IPFS` `MySQL`
+`Python` `Flask` `Solidity` `IPFS` `MySQL`
 
 </td>
 <td width="50%" valign="top">
 
 ### ◈ Dynamic Budgeting Tool
 
-<img src="https://img.shields.io/badge/DOMAIN-DATA%20ANALYTICS-06B6D4?style=flat-square"/>
+<img src="https://img.shields.io/badge/DATA%20ANALYTICS-06B6D4?style=flat-square"/>
 
-**Personal Finance & Budget Analysis Tool**
+**Personal Finance & Budget Analysis**
 
 - Income and expense tracking
 - Budget analysis
 - Data processing
-- Financial insights through data
+- Financial insights
 
-`Python` `Pandas` `Data Analysis`
+`Python` `Pandas`
 
 </td>
 </tr>
@@ -196,33 +175,33 @@ Software | AI/ML | Blockchain
 
 ---
 
-## `04 // GITHUB INSIGHTS`
+## ◈ 04 — GITHUB ANALYTICS
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=vaishu-112004&show_icons=true&hide_border=true&bg_color=030712&title_color=38BDF8&icon_color=0EA5E9&text_color=CBD5E1&rank_icon=github" alt="GitHub statistics"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=vaishu-112004&show_icons=true&hide_border=true&bg_color=030712&title_color=38BDF8&icon_color=0EA5E9&text_color=CBD5E1" alt="GitHub statistics"/>
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vaishu-112004&layout=compact&hide_border=true&bg_color=030712&title_color=38BDF8&text_color=CBD5E1" alt="Most used languages"/>
 
 <br/><br/>
 
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=vaishu-112004&hide_border=true&background=030712&ring=38BDF8&fire=0EA5E9&currStreakLabel=38BDF8&sideLabels=38BDF8&dates=94A3B8&currStreakNum=E0F7FF&sideNums=E0F7FF" alt="Contribution streak"/>
+<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=vaishu-112004&hide_border=true&background=030712&ring=38BDF8&fire=0EA5E9&currStreakLabel=38BDF8&sideLabels=38BDF8&dates=94A3B8&currStreakNum=E0F7FF&sideNums=E0F7FF" alt="GitHub contribution streak"/>
 
 </div>
 
 ---
 
-## `05 // EDUCATION`
+## ◈ 05 — EDUCATION
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<img src="https://img.shields.io/badge/01-BACHELOR'S_DEGREE-0284C7?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/BACHELOR'S_DEGREE-0284C7?style=for-the-badge"/>
 
-### B.Tech – Computer Science & Technology
+**B.Tech — Computer Science & Technology**
 
-**UMIT, SNDT Women's University**
+UMIT, SNDT Women's University
 
 2024 – 2027
 
@@ -231,11 +210,11 @@ Software | AI/ML | Blockchain
 </td>
 <td width="50%" valign="top">
 
-<img src="https://img.shields.io/badge/02-DIPLOMA-0369A1?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/DIPLOMA-0369A1?style=for-the-badge"/>
 
-### Diploma – Electrical Engineering
+**Diploma — Electrical Engineering**
 
-**VJTI, Mumbai**
+VJTI, Mumbai
 
 2021 – 2024
 
@@ -247,59 +226,50 @@ Software | AI/ML | Blockchain
 
 ---
 
-## `06 // CURRENT MISSION`
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/LEARN-38BDF8?style=for-the-badge&labelColor=030712"/>
-<img src="https://img.shields.io/badge/BUILD-0EA5E9?style=for-the-badge&labelColor=030712"/>
-<img src="https://img.shields.io/badge/IMPROVE-0284C7?style=for-the-badge&labelColor=030712"/>
-
-</div>
+## ◈ 06 — CURRENT MISSION
 
 ```bash
-┌──[ VAISHNAVI@DEV-ENVIRONMENT ]
-│
-├── CURRENT_FOCUS
-│   ├── Java & OOP
-│   ├── Python
-│   ├── Data Structures & Algorithms
-│   ├── AI / Machine Learning
-│   └── Blockchain Development
-│
-├── DEVELOPMENT_GOALS
-│   ├── Strengthen coding fundamentals
-│   ├── Build practical applications
-│   ├── Improve problem-solving skills
-│   └── Prepare for software development roles
-│
-└── EXECUTE: LEARN → BUILD → TEST → EVOLVE
+$ whoami
+Vaishnavi Sonawane
+
+$ learning
+Java | Python | DSA | AI/ML | Blockchain
+
+$ building
+Practical software and technology projects
+
+$ goal
+Strengthen fundamentals and prepare for
+software development opportunities
+
+$ philosophy
+LEARN → BUILD → TEST → IMPROVE
 ```
 
 ---
 
-## `07 // LET'S CONNECT`
+## ◈ 07 — CONNECT WITH ME
 
 <div align="center">
 
-**Have an idea, opportunity, or interesting project? Let's connect.**
+**Let's connect, exchange ideas and build something meaningful.**
 
 <br/>
 
 <a href="https://github.com/vaishu-112004">
-<img src="https://img.shields.io/badge/GITHUB-EXPLORE_MY_WORK-030712?style=for-the-badge&logo=github&logoColor=38BDF8"/>
+<img src="https://img.shields.io/badge/GITHUB-030712?style=for-the-badge&logo=github&logoColor=38BDF8"/>
 </a>
 
 <a href="https://www.linkedin.com/in/vaishnavi-sonawane-96b633328/">
-<img src="https://img.shields.io/badge/LINKEDIN-LET'S_CONNECT-030712?style=for-the-badge&logo=linkedin&logoColor=38BDF8"/>
+<img src="https://img.shields.io/badge/LINKEDIN-030712?style=for-the-badge&logo=linkedin&logoColor=38BDF8"/>
 </a>
 
 <br/><br/>
 
-### `BUILDING TODAY. INNOVATING TOMORROW.`
+### `DREAM • DEVELOP • DELIVER`
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00BFFF,50:075985,100:030712&height=130&section=footer" alt="Neon Nexus footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:030712,50:075985,100:00BFFF&height=120&section=footer" alt="Neon footer"/>
 
-<sub>DESIGNED & BUILT WITH CURIOSITY BY VAISHNAVI SONAWANE</sub>
+<sub>CRAFTED WITH CURIOSITY BY VAISHNAVI SONAWANE</sub>
 
 </div>
